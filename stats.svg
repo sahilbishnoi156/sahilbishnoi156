@@ -35,22 +35,22 @@
   <text class="sans val s1 step" x="18" y="68">64</text>
   <text class="sans val s2 step" x="18" y="68">128</text>
   <text class="sans val s3 step" x="18" y="68">192</text>
-  <text class="sans val s4 step" x="18" y="68">255</text>
-  <text class="sans val s5 step" x="18" y="68">319</text>
-  <text class="sans val s6 step" x="18" y="68">383</text>
-  <text class="sans val s7 final" x="18" y="68">447</text>
+  <text class="sans val s4 step" x="18" y="68">256</text>
+  <text class="sans val s5 step" x="18" y="68">320</text>
+  <text class="sans val s6 step" x="18" y="68">384</text>
+  <text class="sans val s7 final" x="18" y="68">448</text>
   <text class="mono sub" x="18" y="94">May 2023 – Present</text>
 
   <!-- Column 2 -->
   <text class="mono lbl" x="198" y="32">COMMITS &amp; LOC</text>
   <text class="sans val s0 step" x="198" y="68">0</text>
   <text class="sans val s1 step" x="198" y="68">55</text>
-  <text class="sans val s2 step" x="198" y="68">109</text>
-  <text class="sans val s3 step" x="198" y="68">164</text>
+  <text class="sans val s2 step" x="198" y="68">110</text>
+  <text class="sans val s3 step" x="198" y="68">165</text>
   <text class="sans val s4 step" x="198" y="68">219</text>
   <text class="sans val s5 step" x="198" y="68">274</text>
-  <text class="sans val s6 step" x="198" y="68">328</text>
-  <text class="sans val s7 final" x="198" y="68">383</text>
+  <text class="sans val s6 step" x="198" y="68">329</text>
+  <text class="sans val s7 final" x="198" y="68">384</text>
   <text class="mono sub" x="198" y="94"><tspan class="add">+748.5k</tspan> / <tspan class="del">-125.9k</tspan></text>
 
   <!-- Column 3 -->
