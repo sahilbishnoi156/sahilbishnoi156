@@ -242,44 +242,95 @@ const countUp = (x, y, target, format = fmtNum, suffix = "") =>
     return `<text class="${cls}" x="${x}" y="${y}">${format(val)}${suffix}</text>`;
   }).join("\n  ");
 
-const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 120" width="540" height="120" role="img" aria-label="GitHub Stats">
+const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 120" width="860" height="120" role="img" aria-label="Sahil Poonia — Software and AI Engineer">
   <style>
+    .bg { fill: #070707; }
+    .frame { fill: none; stroke: #262626; stroke-width: 1; }
+    .corner { fill: none; stroke: #737373; stroke-width: 1.2; }
     .div { stroke: rgba(139,148,158,0.22); stroke-width: 1; }
     .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
     .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .muted { fill: #7a7a7a; font-size: 10.5px; letter-spacing: 2px; }
+    .title { fill: #ffffff; font-size: 26px; font-weight: 700; letter-spacing: -0.6px; }
+    .sub { fill: #a3a3a3; font-size: 12.5px; }
     .lbl { fill: #8b949e; font-size: 10px; letter-spacing: 1.2px; }
     .val { fill: #ffffff; font-size: 24px; font-weight: 700; }
-    .sub { fill: #8b949e; font-size: 10.5px; }
+    .stat-sub { fill: #8b949e; font-size: 10.5px; }
     .add { fill: #3fb950; }
     .del { fill: #f85149; }
+    .dot { fill: #ffffff; animation: pulse 2s ease-in-out infinite; }
+    .cursor { fill: #ffffff; animation: blink 1.1s steps(1) infinite; }
+    .scan { fill: url(#scanGrad); animation: sweep 5.5s linear infinite; }
+    .scan-light { fill: url(#scanGradLight); display: none; }
     ${stepCss}
+
     @media (prefers-reduced-motion: reduce) {
       .step { display: none; }
       .final { opacity: 1; animation: none; }
+      .dot, .cursor, .scan { animation: none; }
     }
     @media (prefers-color-scheme: light) {
-      .val { fill: #1f2328; }
-      .lbl, .sub { fill: #59636e; }
+      .bg { fill: #ffffff; }
+      .frame { stroke: #d0d7de; }
+      .corner { stroke: #8c959f; }
+      .muted, .sub, .lbl, .stat-sub { fill: #59636e; }
+      .title, .val, .dot, .cursor { fill: #1f2328; }
+      .scan-dark { display: none; }
+      .scan-light { display: block; }
     }
+
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes sweep { 0% { transform: translateX(-180px); } 100% { transform: translateX(920px); } }
   </style>
 
-  <line class="div" x1="180" y1="14" x2="180" y2="106" />
-  <line class="div" x1="360" y1="14" x2="360" y2="106" />
+  <defs>
+    <linearGradient id="scanGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="scanGradLight" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0" />
+      <stop offset="50%" stop-color="#000000" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="clip">
+      <rect x="1" y="1" width="858" height="118" rx="4" />
+    </clipPath>
+  </defs>
 
-  <!-- Column 1 -->
-  <text class="mono lbl" x="18" y="32">CONTRIBUTIONS</text>
-  ${countUp(18, 68, totalContribs)}
-  <text class="mono sub" x="18" y="94">${joined} – Present</text>
+  <rect class="bg" x="1" y="1" width="858" height="118" rx="4" />
+  <g clip-path="url(#clip)">
+    <rect class="scan scan-dark" x="0" y="0" width="160" height="120" />
+    <rect class="scan scan-light" x="0" y="0" width="160" height="120" />
+  </g>
+  <rect class="frame" x="1" y="1" width="858" height="118" rx="4" />
 
-  <!-- Column 2 -->
-  <text class="mono lbl" x="198" y="32">COMMITS &amp; LOC</text>
-  ${countUp(198, 68, commits)}
-  <text class="mono sub" x="198" y="94"><tspan class="add">+${fmtK(added)}</tspan> / <tspan class="del">-${fmtK(deleted)}</tspan></text>
+  <!-- Reticle corners -->
+  <path class="corner" d="M 10 22 L 10 10 L 22 10" />
+  <path class="corner" d="M 838 10 L 850 10 L 850 22" />
+  <path class="corner" d="M 10 98 L 10 110 L 22 110" />
+  <path class="corner" d="M 838 110 L 850 110 L 850 98" />
 
-  <!-- Column 3 -->
-  <text class="mono lbl" x="378" y="32">STREAK &amp; REPOS</text>
-  ${countUp(378, 68, longest, (n) => `${n}d`, ` <tspan class="sub" font-weight="400">best</tspan>`)}
-  <text class="mono sub" x="378" y="94">${current}d streak · ${totalRepos} repos</text>
+  <!-- Hero left -->
+  <circle class="dot" cx="30" cy="26" r="3" />
+  <text class="mono muted" x="42" y="30">OPEN TO SOFTWARE ENGINEERING ROLES</text>
+  <text class="sans title" x="28" y="66">Software and AI Engineer.</text>
+  <text class="mono sub" x="28" y="94">$ whoami → ex-Amazon SDE Intern <tspan class="cursor">█</tspan></text>
+
+  <!-- Stats right -->
+  <line class="div" x1="538" y1="16" x2="538" y2="104" />
+
+  <text class="mono lbl" x="560" y="32">CONTRIBUTIONS</text>
+  ${countUp(560, 68, totalContribs)}
+  <text class="mono stat-sub" x="560" y="94">${joined} – Present</text>
+
+  <line class="div" x1="696" y1="20" x2="696" y2="100" />
+
+  <text class="mono lbl" x="716" y="32">COMMITS &amp; LOC</text>
+  ${countUp(716, 68, commits)}
+  <text class="mono stat-sub" x="716" y="94"><tspan class="add">+${fmtK(added)}</tspan> / <tspan class="del">-${fmtK(deleted)}</tspan></text>
 </svg>`;
 
-writeFileSync("stats.svg", svg);
+writeFileSync("hero.svg", svg);
