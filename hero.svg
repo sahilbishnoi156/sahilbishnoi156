@@ -80,7 +80,7 @@
   <circle class="dot" cx="30" cy="26" r="3" />
   <text class="mono muted" x="42" y="30">OPEN TO SOFTWARE ENGINEERING ROLES</text>
   <text class="sans title" x="28" y="66">Software and AI Engineer.</text>
-  <text class="mono sub" x="28" y="94">$whoami: Sahil Poonia, Ex-Amazon SDE Intern.<tspan class="cursor">█</tspan></text>
+  <text class="mono sub" x="28" y="94">$ whoami → ex-Amazon SDE Intern <tspan class="cursor">█</tspan></text>
 
   <!-- Stats right -->
   <line class="div" x1="538" y1="16" x2="538" y2="104" />
@@ -88,12 +88,12 @@
   <text class="mono lbl" x="560" y="32">CONTRIBUTIONS</text>
   <text class="sans val s0 step" x="560" y="68">0</text>
   <text class="sans val s1 step" x="560" y="68">64</text>
-  <text class="sans val s2 step" x="560" y="68">128</text>
-  <text class="sans val s3 step" x="560" y="68">192</text>
-  <text class="sans val s4 step" x="560" y="68">256</text>
-  <text class="sans val s5 step" x="560" y="68">320</text>
-  <text class="sans val s6 step" x="560" y="68">384</text>
-  <text class="sans val s7 final" x="560" y="68">448</text>
+  <text class="sans val s2 step" x="560" y="68">129</text>
+  <text class="sans val s3 step" x="560" y="68">193</text>
+  <text class="sans val s4 step" x="560" y="68">257</text>
+  <text class="sans val s5 step" x="560" y="68">321</text>
+  <text class="sans val s6 step" x="560" y="68">386</text>
+  <text class="sans val s7 final" x="560" y="68">450</text>
   <text class="mono stat-sub" x="560" y="94">May 2023 – Present</text>
 
   <line class="div" x1="696" y1="20" x2="696" y2="100" />
@@ -103,9 +103,9 @@
   <text class="sans val s1 step" x="716" y="68">55</text>
   <text class="sans val s2 step" x="716" y="68">110</text>
   <text class="sans val s3 step" x="716" y="68">165</text>
-  <text class="sans val s4 step" x="716" y="68">219</text>
-  <text class="sans val s5 step" x="716" y="68">274</text>
-  <text class="sans val s6 step" x="716" y="68">329</text>
-  <text class="sans val s7 final" x="716" y="68">384</text>
-  <text class="mono stat-sub" x="716" y="94"><tspan class="add">+748.5k</tspan> / <tspan class="del">-125.9k</tspan></text>
+  <text class="sans val s4 step" x="716" y="68">221</text>
+  <text class="sans val s5 step" x="716" y="68">276</text>
+  <text class="sans val s6 step" x="716" y="68">331</text>
+  <text class="sans val s7 final" x="716" y="68">386</text>
+  <text class="mono stat-sub" x="716" y="94"><tspan class="add">+748.7k</tspan> / <tspan class="del">-126.1k</tspan></text>
 </svg>
