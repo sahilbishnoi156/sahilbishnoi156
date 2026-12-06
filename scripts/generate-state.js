@@ -242,7 +242,7 @@ const countUp = (x, y, target, format = fmtNum, suffix = "") =>
     return `<text class="${cls}" x="${x}" y="${y}">${format(val)}${suffix}</text>`;
   }).join("\n  ");
 
-const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 120" width="100%" role="img" aria-label="GitHub Stats">
+const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 120" width="540" height="120" role="img" aria-label="GitHub Stats">
   <style>
     .div { stroke: rgba(139,148,158,0.22); stroke-width: 1; }
     .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
