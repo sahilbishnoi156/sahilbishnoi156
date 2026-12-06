@@ -5,9 +5,9 @@
 <p align="center">
   <a href="https://sahilpoonia.dev/#stack">
     <picture>
-      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,java,kotlin,c,cpp,py,react,nextjs,nestjs,spring,flutter,mongodb,mysql,graphql,aws,docker,linux&perline=17&theme=light" />
-      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,java,kotlin,c,cpp,py,react,nextjs,nestjs,spring,flutter,mongodb,mysql,graphql,aws,docker,linux&perline=17&theme=dark" />
-      <img src="https://skillicons.dev/icons?i=ts,java,kotlin,c,cpp,py,react,nextjs,nestjs,spring,flutter,mongodb,mysql,graphql,aws,docker,linux&perline=17&theme=dark" alt="Technologies I work with" width="100%" />
+      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cjava%2Ckotlin%2Cc%2Ccpp%2Cpy%2Creact%2Cnextjs%2Cnestjs%2Cspring%2Cflutter%2Cmongodb%2Cmysql%2Cgraphql%2Caws%2Cdocker%2Clinux&perline=17&theme=light" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjava%2Ckotlin%2Cc%2Ccpp%2Cpy%2Creact%2Cnextjs%2Cnestjs%2Cspring%2Cflutter%2Cmongodb%2Cmysql%2Cgraphql%2Caws%2Cdocker%2Clinux&perline=17&theme=dark" />
+      <img src="https://skillicons.dev/icons?i=ts%2Cjava%2Ckotlin%2Cc%2Ccpp%2Cpy%2Creact%2Cnextjs%2Cnestjs%2Cspring%2Cflutter%2Cmongodb%2Cmysql%2Cgraphql%2Caws%2Cdocker%2Clinux&perline=17&theme=dark" alt="Technologies I work with" width="100%" />
     </picture>
   </a>
 </p>
