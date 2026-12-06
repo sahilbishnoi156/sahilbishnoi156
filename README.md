@@ -5,20 +5,33 @@
 <p align="center">
   <a href="https://sahilpoonia.dev/#stack">
     <picture>
-      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,c,cpp,java,kotlin,py,react,nextjs,nodejs,spring,postgres,mongodb,aws,docker,linux&perline=16&theme=light" />
-      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,c,cpp,java,kotlin,py,react,nextjs,nodejs,spring,postgres,mongodb,aws,docker,linux&perline=16&theme=dark" />
-      <img src="https://skillicons.dev/icons?i=ts,js,c,cpp,java,kotlin,py,react,nextjs,nodejs,spring,postgres,mongodb,aws,docker,linux&perline=16&theme=dark" alt="Technologies I work with" width="100%" />
+      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,java,kotlin,c,cpp,py,react,nextjs,nestjs,spring,flutter,mongodb,mysql,graphql,aws,docker,linux&perline=17&theme=light" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,java,kotlin,c,cpp,py,react,nextjs,nestjs,spring,flutter,mongodb,mysql,graphql,aws,docker,linux&perline=17&theme=dark" />
+      <img src="https://skillicons.dev/icons?i=ts,java,kotlin,c,cpp,py,react,nextjs,nestjs,spring,flutter,mongodb,mysql,graphql,aws,docker,linux&perline=17&theme=dark" alt="Technologies I work with" width="100%" />
     </picture>
   </a>
 </p>
 
-> ### I keep building projects, optimizing them to death, and leaving them with 0 users. Haven't learned my lesson yet.
-> ### Curious about full-stack apps, C/Linux tooling, and hardware/AI experiments. Basically whatever keeps me up past 2 AM.
+<p align="center">
+  <strong>AI:</strong> <code>LLM orchestration</code> · <code>MCP servers &amp; tools</code> · <code>RAG &amp; embeddings</code> · <code>agentic workflows</code> · <code>prompt &amp; eval design</code> · <code>structured outputs</code>
+</p>
 
-**Things I do for love of the game** ([check all](https://sahilpoonia.dev/articles))
+> I build things end to end, then optimize them to death. Now learning to ship for real users.
+> Into full-stack apps, C/Linux tooling, and AI experiments. Whatever keeps me up past 2 AM.
+
+**Now:** building an AI engineering-intelligence platform that turns rough ideas into researched, MCP-ready implementation blueprints for developers and AI coding agents.
+
+**Experience**
+- **Amazon Music** · SDE Intern · Android Auto / CarPlay media pages, cut playback latency 25%
+- **Wissen Technology** · Intern · recruitment platform on Spring Boot + React
+- **DRDO RAC** · Intern · Next.js + NestJS + Flutter, deployed in an air-gapped setup
+
+**Writing** ([all articles](https://sahilpoonia.dev/articles))
 - **Latest:** [Spring Physics Explained: Damped Harmonic Oscillators in UI and WebGL](https://sahilpoonia.dev/articles/spring-physics-explained)
 - **My Fav:** [Hybrid Feed Fan-Out: Balancing Write Amplification and Tail Latency](https://sahilpoonia.dev/articles/hybrid-feed-fanout)
 - **People's Fav:** [Zero-Knowledge P2P Clipboard Relay *(Blueprint)*](https://sahilpoonia.dev/blueprints/decentralized-clipboard)
-- **Client Work:** Founder [@nlarge global](https://nlargecorp.com)
 
-*Social links are over on your left*
+**Build with me:** browse the [portfolio blueprints](https://sahilpoonia.dev/blueprints) to help or contribute to ongoing projects and open ideas. Client work: [@nlarge global](https://nlargecorp.com)
+
+<!-- Add your LinkedIn URL here -->
+📫 [sahilpooniacorp@gmail.com](mailto:sahilpooniacorp@gmail.com) · [Portfolio](https://sahilpoonia.dev)
